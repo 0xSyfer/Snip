@@ -31,7 +31,7 @@ Snip shows who doesn’t follow you back, who went quiet and who unfollowed you.
 
 FREE: Full scan of who you follow · Every quick pick: non-followers, ghosts, eggs · Fake follower check with proof · 25 unfollows and 10 removals a day.
 PRO ($6/month or $39 once): Unlimited unfollows and removals · Everything that hurts reach, in one click · Who unfollowed you · History with Follow again · CSV export of every list.
-Want every Syfer app? The Syfer Suite unlocks Aurora, Flock, Snip, Sniff and Pyre: $24/month or $199 once.
+Want every Syfer app? Fusion unlocks Aurora, Flock, Snip, Sniff and Pyre: $24/month or $199 once.
 
 PRIVATE BY DESIGN
 • No login: Snip reads your X tab
