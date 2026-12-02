@@ -1,0 +1,11 @@
+# Never published: Chrome metadata, local tools, builds, secrets
+.DS_Store
+_metadata/
+.claude/
+release/
+node_modules/
+*.zip
+*.pem
+.env
+.env.*
+!.env.example

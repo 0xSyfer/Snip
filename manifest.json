@@ -1,0 +1,79 @@
+{
+  "manifest_version": 3,
+  "name": "Snip: unfollow cleaner for X",
+  "short_name": "Snip",
+  "version": "1.5.0",
+  "description": "See who doesn’t follow you back, who went quiet and who unfollowed you, and remove the fake accounts that follow you.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://x.com/*",
+    "https://twitter.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Snip",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "inject.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "shared.js",
+        "syfer-pro.js",
+        "ui-css.js",
+        "detect.js",
+        "app.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "snip_frame",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "homepage_url": "https://syfer.fun/snip/",
+  "minimum_chrome_version": "116",
+  "externally_connectable": {
+    "matches": [
+      "https://syfer.fun/*"
+    ]
+  }
+}
